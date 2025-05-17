@@ -25,6 +25,7 @@
 - HeidiSQL
 - GitHub
 - Copilot y ChatGPT 4o para la generación de imágenes
+- Lottiefiles para las animaciones
 
 ## Instalación
 
