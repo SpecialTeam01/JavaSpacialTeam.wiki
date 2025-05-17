@@ -7,10 +7,9 @@
 ## Características
 
 - CRUD completo para Astronautas, Planetas y Misiones
-- Relación N-M entre Astronautas y Planetas vía Misiones
-- Vistas JSP con Bootstrap
+- Relación muchos a muchos entre las 3 entidades de la base de datos. 
+- Vistas JSP estilizadas con Bootstrap
 - JDBC 
-- Servlets
 
 ## Tecnologías
 
@@ -19,6 +18,13 @@
 - MariaDB
 - Apache Tomcat 9
 - Boostrap
+
+## Herramientas 
+
+- IDE IntelliJ (Ultimate Edition)
+- HeidiSQL
+- GitHub
+- Copilot y ChatGPT 4o para la generación de imágenes
 
 ## Instalación
 
