@@ -1,5 +1,3 @@
-### Uso
-
 1. **Home**:
    - Pagina inicial con la presentación de la web.
    - Buscador por nombre, que redirige a cada una de las tablas a elección.
